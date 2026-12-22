@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "name": "Yogeshwaran",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 2,
+        "name": "ram",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 5,
+        "name": "roopan",
+        "age": 22,
+        "department": "CSE"
+    },
+    {
+        "id": 5,
+        "name": "kailash",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 6,
+        "name": "karthick",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 7,
+        "name": "ravi",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 8,
+        "name": "ram",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 10,
+        "name": "bharath",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 11,
+        "name": "logeshkumar",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 10,
+        "name": "sanjay",
+        "age": 20,
+        "department": "CSE"
+    },
+    {
+        "id": 11,
+        "name": "ganesh",
+        "age": 20,
+        "department": "CSE"
+    }
+]
